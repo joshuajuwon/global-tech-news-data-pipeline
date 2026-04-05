@@ -1,0 +1,6 @@
+.env
+__pycache__/
+*.pyc
+include/extracted_news.csv
+include/cleaned_news.csv
+.airflowignore

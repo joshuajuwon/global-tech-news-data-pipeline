@@ -1,0 +1,5 @@
+apache-airflow
+pandas
+requests
+boto3
+python-dotenv
